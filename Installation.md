@@ -25,3 +25,6 @@ To install do the following things:
     - `source gtfo/bin/activate`
 * `pip install -r requirements.txt`
 * `gtfo -h`
+
+
+Also if you have globally installed `gtfo` then you can write the path to the `gtfo` folder in your `.bashrc` or `.zshrc` this way you'll be able to execute gtfo from any directory.
