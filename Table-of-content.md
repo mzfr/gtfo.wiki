@@ -1,5 +1,3 @@
-### Table of content
-
 - [Introduction](#introduction)
 - [Installation](#installation)
     + [Without Virtual environment](#without-virtual-environment)
