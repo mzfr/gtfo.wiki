@@ -10,7 +10,7 @@ To install do the following things:
 * `pip install -r requirements.txt --user`
 * `gtfo -h`
 
-#### Without Virtual environment
+#### With Virtual environment
 
 You must be using `Python3` to run this project.
 
